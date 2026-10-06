@@ -40,5 +40,28 @@ I now have access to pfsense with my IPv4 LAN address on my browser :
 
 <img width="947" height="599" alt="image" src="https://github.com/user-attachments/assets/53fe84fb-9609-46ad-b4fd-0efc32523007" />
 
+This interface is the management interface of pfsense
+
+## Configuration pfsense
+
+1. Création d'une interface VLAN 120 : 
+
+<img width="462" height="328" alt="image" src="https://github.com/user-attachments/assets/7a28b79a-18c7-4d89-8ba9-4f203bd0d306" />
+
+2. Attribution d'une adresse sur l'interface OPT2 : 10.12.0.254/24
+
+3. Création d'une règle d'accès any/any sur l'interface OPT2 : 
+
+<img width="945" height="158" alt="image" src="https://github.com/user-attachments/assets/5fd2a34e-0207-4219-8aef-60eb7d37ea52" />
+ 
+4. Ajout de DHCP sur OPT2 : 
+
+<img width="932" height="705" alt="image" src="https://github.com/user-attachments/assets/85d83cac-8ba7-465d-a244-3cdca242d057" />
+
+## Pfsense validation
+
+
+
+
 
 
