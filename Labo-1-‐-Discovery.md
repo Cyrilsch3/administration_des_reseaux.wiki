@@ -20,3 +20,25 @@ Mac address of interface attached to stuWan : BC:24:11:E4:2E:10,bridge
 
 Mac address of interface attached to stuMgm : BC:24:11:BD:66:F0,bridge
 
+The wan interface is configured with the static IP address 172.31.90.12/24
+
+Is gateway and DNS server are 172.31.90.254
+
+Then we have installed the OS and the machine restarted.
+
+The interface LAN, WAN and OPT1 have been assigned respectively to vtnet0, vtnet1 and vtnet2
+
+<img width="670" height="141" alt="image" src="https://github.com/user-attachments/assets/42425528-5758-4cdc-8845-55f5329e7a4b" />
+
+Now, we are going to give each address an IPv4 :
+
+WAN : 172.31.90.12/24 and the default gateway is 172.31.90.254
+
+LAN : 172.31.80.212/24
+
+I now have access to pfsense with my IPv4 LAN address on my browser : 
+
+<img width="947" height="599" alt="image" src="https://github.com/user-attachments/assets/53fe84fb-9609-46ad-b4fd-0efc32523007" />
+
+
+
