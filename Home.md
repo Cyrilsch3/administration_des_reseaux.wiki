@@ -1,3 +1,3 @@
-# Page d'accueil pour rapport des TP
+# Page d'accueil pour rapport des TP du groupe 12
 
 [Lien vers le Labo 1](https://github.com/Cyrilsch3/administration_des_reseaux/wiki/Labo-1-%E2%80%90-Discovery)
