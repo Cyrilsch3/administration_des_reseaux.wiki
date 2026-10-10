@@ -44,21 +44,21 @@ This interface is the management interface of pfsense
 
 ## Configuration pfsense
 
-1. Création d'une interface VLAN 120 : 
+1. Creation of the interface VLAN 120 : 
 
 <img width="462" height="328" alt="image" src="https://github.com/user-attachments/assets/7a28b79a-18c7-4d89-8ba9-4f203bd0d306" />
 
-2. Attribution d'une adresse sur l'interface OPT2 : 10.12.0.254/24
+2. Attribution of an address on the interface OPT2 : 10.12.0.254/24
 
-3. Création d'une règle d'accès any/any sur l'interface OPT2 : 
+3. Creation of an access rule any/any on the interface OPT2 : 
 
 <img width="945" height="158" alt="image" src="https://github.com/user-attachments/assets/5fd2a34e-0207-4219-8aef-60eb7d37ea52" />
  
-4. Ajout de DHCP sur OPT2 : 
+4. Add of DHCP on OPT2 : 
 
 <img width="932" height="705" alt="image" src="https://github.com/user-attachments/assets/85d83cac-8ba7-465d-a244-3cdca242d057" />
 
-## Création de la première VM
+## Creation of the first VM
 
 <img width="695" height="449" alt="image" src="https://github.com/user-attachments/assets/5da17db4-4106-4c33-8943-984f2270a5d3" />
 
@@ -66,9 +66,9 @@ This interface is the management interface of pfsense
 
 <img width="814" height="196" alt="image" src="https://github.com/user-attachments/assets/c3a809a5-47fe-4f3e-99ec-97c91535ecc5" />
 
-La VM à bien une IP dans le VLAN 12 : 10.12.0.50
+The VM as a IP address on VLAN 12 : 10.12.0.50
 
-Elle a aussi accès à Internet
+She has access to Internet
 
 <img width="826" height="152" alt="image" src="https://github.com/user-attachments/assets/389ac8ce-2654-4b65-b1a2-14d5c4224896" />
 
