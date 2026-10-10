@@ -58,8 +58,6 @@ This interface is the management interface of pfsense
 
 <img width="932" height="705" alt="image" src="https://github.com/user-attachments/assets/85d83cac-8ba7-465d-a244-3cdca242d057" />
 
-## Pfsense validation
-
 ## Création de la première VM
 
 <img width="695" height="449" alt="image" src="https://github.com/user-attachments/assets/5da17db4-4106-4c33-8943-984f2270a5d3" />
