@@ -14,6 +14,10 @@ The base infrastructure was deployed on a **Proxmox** hypervisor, with routing h
 
 * **Network Services:** DHCP relay configured on pfSense for VLAN 121, pointing to the Active Directory server (`10.12.0.51`).
 
+<img width="243" height="44" alt="image" src="https://github.com/user-attachments/assets/8b1ec4fa-4d6d-452a-a015-3d3c7a5521ab" />
+<img width="995" height="84" alt="image" src="https://github.com/user-attachments/assets/a8cf8b81-400c-4fc1-ba2a-fb537d476743" />
+
+
 ## 2. Domain Controller Deployment
 
 A Windows Server 2025 machine was promoted as the primary domain controller.
@@ -24,9 +28,16 @@ A Windows Server 2025 machine was promoted as the primary domain controller.
 
   * **AD DS** (Active Directory Domain Services)
 
+<img width="1166" height="816" alt="image" src="https://github.com/user-attachments/assets/f2c87728-f30e-4f4d-bc2b-2257fcb2ef18" />
+
   * **DNS** (Local domain name resolution)
 
+<img width="838" height="233" alt="image" src="https://github.com/user-attachments/assets/895db261-2bf4-4a3e-8ae2-8199c1b78779" />
+
   * **DHCP** (Lease distribution for the Client VLAN, authorized in AD)
+
+<img width="398" height="256" alt="image" src="https://github.com/user-attachments/assets/87aff522-21dc-4222-b131-936d97ffbaf3" />
+
 
 ## 3. Active Directory Structure and Objects
 
@@ -42,6 +53,11 @@ To follow best practices and enable the application of Group Policy Objects (GPO
 
   * Membership: The user was successfully added to the `students` security group.
 
+<img width="541" height="267" alt="image" src="https://github.com/user-attachments/assets/19c65e5f-b014-4254-b4fb-b35f68f813eb" />
+
+<img width="644" height="146" alt="image" src="https://github.com/user-attachments/assets/d5279e58-873c-4988-b7b1-6de49d74c2fb" />
+
+
 ## 4. Client Workstation Integration
 
 The Windows client machine was configured to join the corporate environment.
@@ -53,6 +69,9 @@ The Windows client machine was configured to join the corporate environment.
 3. Moved the computer object from the default container to the `OU_Computers` organizational unit.
 
 4. Validated logon with the previously created standard user account.
+
+<img width="850" height="703" alt="image" src="https://github.com/user-attachments/assets/25a01444-7bfe-4afc-b590-d3ccda6ae67c" />
+
 
 ## 5. Group Policy Objects (GPO)
 
