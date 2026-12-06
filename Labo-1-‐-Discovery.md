@@ -22,15 +22,15 @@ Mac address of interface attached to stuMgm : BC:24:11:BD:66:F0,bridge
 
 The wan interface is configured with the static IP address 172.31.90.12/24
 
-Is gateway and DNS server are 172.31.90.254
+Its gateway and DNS server are 172.31.90.254
 
 Then we have installed the OS and the machine restarted.
 
-The interface LAN, WAN and OPT1 have been assigned respectively to vtnet0, vtnet1 and vtnet2
+The interfaces WAN, LAN and OPT1 have been assigned respectively to vtnet0, vtnet1 and vtnet2
 
 <img width="670" height="141" alt="image" src="https://github.com/user-attachments/assets/42425528-5758-4cdc-8845-55f5329e7a4b" />
 
-Now, we are going to give each address an IPv4 :
+Now, we are going to give each interface an IPv4 address :
 
 WAN : 172.31.90.12/24 and the default gateway is 172.31.90.254
 
@@ -48,13 +48,13 @@ This interface is the management interface of pfsense
 
 <img width="462" height="328" alt="image" src="https://github.com/user-attachments/assets/7a28b79a-18c7-4d89-8ba9-4f203bd0d306" />
 
-2. Attribution of an address on the interface OPT2 : 10.12.0.254/24
+2. Assignment of an address to the OPT2 interface : 10.12.0.254/24
 
 3. Creation of an access rule any/any on the interface OPT2 : 
 
 <img width="945" height="158" alt="image" src="https://github.com/user-attachments/assets/5fd2a34e-0207-4219-8aef-60eb7d37ea52" />
  
-4. Add of DHCP on OPT2 : 
+4. Addition of a DHCP server on OPT2 : 
 
 <img width="932" height="705" alt="image" src="https://github.com/user-attachments/assets/85d83cac-8ba7-465d-a244-3cdca242d057" />
 
@@ -66,9 +66,9 @@ This interface is the management interface of pfsense
 
 <img width="814" height="196" alt="image" src="https://github.com/user-attachments/assets/c3a809a5-47fe-4f3e-99ec-97c91535ecc5" />
 
-The VM as a IP address on VLAN 12 : 10.12.0.50
+The VM has an IP address on VLAN 120 (network 10.12.0.0/24) : 10.12.0.50
 
-She has access to Internet
+It has access to the Internet
 
 <img width="826" height="152" alt="image" src="https://github.com/user-attachments/assets/389ac8ce-2654-4b65-b1a2-14d5c4224896" />
 

@@ -79,7 +79,7 @@ To ensure centralized management of the IT environment, a unified GPO named `GPO
 
 * **Password Policy:** Enabled the *Password must meet complexity requirements* setting.
 
-* **Time Synchronization (NTP):** Configured the Windows NTP client to force synchronization with the domain controller (Server: `10.12.0.51,0x9`, Type: `NT5DS`).
+* **Time Synchronization (NTP):** Configured the Windows NTP client in `NT5DS` mode (domain hierarchy), so domain members synchronize their clock with the domain controller (`10.12.0.51`). Note: the `NtpServer` value (`10.12.0.51,0x9`) is only used when the type is `NTP`; with `NT5DS`, the client follows the domain hierarchy.
 
 * **Remote Access (RDP):**
 
