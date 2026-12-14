@@ -87,15 +87,15 @@ seize naming master
 
 ### 4.1 Schema Master
 * **Action:** Shut down the DC holding the *Schema Master* role (`SRV-AD01`), then attempt to add a new attribute (`attributeSchema`) via `adsiedit.msc` (*Schema* naming context).
-* **Observation:** *(Insert error screenshot)* — Write access to the schema is blocked and attribute creation fails (*cannot contact the Schema Master*).
+* **Observation:** Write access to the schema is blocked and attribute creation fails (*cannot contact the Schema Master*).
 * **Analysis:** The schema is shared across the entire forest. Only one domain controller (*Schema Master*) holds write permissions to the `Schema` partition to prevent conflicting or incompatible structural changes to Active Directory classes and attributes.
 
 ### 4.2 Domain Naming Master
 * **Action:** Shut down the DC holding the *Domain Naming Master* role (`SRV-AD01`), then attempt to add a new domain to the forest (by promoting a new server with *Add a new domain to an existing forest*); *Active Directory Domains and Trusts* (`domain.msc`) is only used to check which DC holds the role.
-* **Observation:** *(Insert screenshot)* — Domain creation fails because the master responsible for domain namespace registration is unreachable.
+* **Observation:** Domain creation fails because the master responsible for domain namespace registration is unreachable.
 * **Analysis:** This role ensures the uniqueness of DNS and NetBIOS names for every domain and application partition within the forest. Without it, no domain can be added or removed.
 
 ### 4.3 RID Master
 * **Action:** Shut down the DC holding the *RID Master* role (`SRV-AD01`), then attempt to create ten new users in *Active Directory Users and Computers*.
-* **Observation:** *(Insert screenshot)* — Creating the 10 users succeeds as long as `SRV-AD02`'s local pool of 500 RIDs is not depleted, but fails once the pool reaches zero.
+* **Observation:** Creating the 10 users succeeds as long as `SRV-AD02`'s local pool of 500 RIDs is not depleted, but fails once the pool reaches zero.
 * **Analysis:** Each domain controller is allocated a sequential block of 500 Relative Identifiers (**RIDs**) by the *RID Master* to generate unique Security Identifiers (**SIDs**) for newly created security principals. Without the *RID Master*, a DC cannot replenish its RID pool once it is exhausted, and therefore can no longer create new users, groups or computer accounts.
